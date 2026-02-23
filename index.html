@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feisbukas</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <h1>Feisbukas</h1>
+    <button id="addcommentBtn">+ Pridėti naują įrašą</button>
+    <div class="card">
+      <img
+        id="avatarPreview"
+        class="avatar"
+        src="https://i.pravatar.cc/80?img=12"
+        alt="avatar"
+      />
+
+      <input id="nameSurname" type="text" placeholder="Vardas pavardė" />
+      <input
+        id="avatarUrl"
+        type="url"
+        placeholder="Avataro nuoroda (nebūtina)"
+      />
+
+      <textarea
+        id="commentText"
+        placeholder="Įrašykite komentarą..."
+      ></textarea>
+    </div>
+
+    <hr />
+
+    <div id="commentsList"></div>
+  </body>
+</html>
